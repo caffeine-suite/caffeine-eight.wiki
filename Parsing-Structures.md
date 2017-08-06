@@ -1,4 +1,6 @@
-* axioms: regular expressions & simple-strings
+* axioms: 
+  - exact-match strings: `'hi'`
+  - regular expressions: `/hi/`
 * conditional: `'hi'?`
 * negative: `!'hi'`
 * could-match: `&'hi'`
