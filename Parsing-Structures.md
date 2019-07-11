@@ -3,6 +3,7 @@ There are eight key structures to understand for writing parsers with CaffeineEi
 1. axioms/terminals: 
   - exact-match strings: `'hi'`
   - regular expressions: `/hi/`
+
 1. conditional: `'hi'?`
 1. negative: `!'hi'`
 1. could-match: `&'hi'`
